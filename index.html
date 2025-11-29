@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Credit Limit by Education</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <style>
+        /* CSS Style for the assignment */
+        body { font-family: sans-serif; }
+        .bar { fill: steelblue; } 
+        .bar:hover { fill: orange; } /* Simple interaction */
+        .tooltip {
+            position: absolute;
+            text-align: center;
+            padding: 6px;
+            font-size: 12px;
+            background: black;
+            color: white;
+            border-radius: 4px;
+            pointer-events: none; /* Let mouse ignore the tooltip itself */
+            opacity: 0; /* Hidden by default */
+            transition: opacity 0.3s;
+        }
+    </style>
+</head>
+<body>
+    <h1>Average Credit Limit by Education Level</h1>
+    <div id="chart"></div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
