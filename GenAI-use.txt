@@ -1,0 +1,6 @@
+Use of Generative AI:
+
+For this project, I came up with the idea of visualizing the average credit limit against education levels using a bar chart. 
+I also implemented the basic webpage structure and layout manually. 
+However, since I am not very familiar with JavaScript programming yet, I used Generative AI (Gemini) to generate 
+the code required for the visualization logic, chart animations, and interactive elements.
